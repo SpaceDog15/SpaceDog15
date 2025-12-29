@@ -1,7 +1,13 @@
 ## Hi there 👋
 
 # 💫 About Me:
-depth sensors and their application.<br>I'm learning and practicing python. I am intrested in designing. <br>Hgihly influenced towards economics 
+## 👋 About Me
+
+I’m exploring **depth sensors and their applications** in computer vision and 3D perception.  
+Currently learning and practicing **Python**, with a focus on building strong fundamentals.  
+
+I’m interested in **design** and how systems are structured and presented.  
+I’m also influenced by **economics**, which shapes how I think about technology and real-world impact.
 
 
 ## 🌐 Socials:

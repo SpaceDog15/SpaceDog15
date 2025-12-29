@@ -1,8 +1,7 @@
-## Hi there 👋
+# Hi there 👋
+
 
 # 💫 About Me:
-## 👋 About Me
-
 I’m exploring **depth sensors and their applications** in computer vision and 3D perception.  
 Currently learning and practicing **Python**, with a focus on building strong fundamentals.  
 

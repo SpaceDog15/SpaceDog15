@@ -34,7 +34,7 @@ I'm an undergrad at **IISER Bhopal**, working at the intersection of **3D percep
                   organizing technical workshops, coordinating faculty/industry seminars
 ```
 
-Beyond the lab — system architecture, UI/UX, and economics. I like thinking about how tech scales and where it actually creates impact. Currently sharpening core **Python** fundamentals while going deeper into perception tooling.
+Beyond the lab — gaming, UI/UX, and economics. I like thinking about how tech scales and where it actually creates impact. Currently sharpening core **Python** fundamentals while going deeper into perception tooling.
 
 <p align="center">:: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: ::</p>
 
@@ -67,16 +67,3 @@ Beyond the lab — system architecture, UI/UX, and economics. I like thinking ab
 ![RealSense](https://img.shields.io/badge/Intel_RealSense-0071C5?style=flat-square&logo=intel&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
-<p align="center">:: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: :: ::</p>
-
-## [ stats ]
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SpaceDog15&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=SpaceDog15&theme=tokyonight&hide_border=true" height="165" alt="Streak Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SpaceDog15&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="Top Languages" />
-</p>

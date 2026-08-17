@@ -1,7 +1,7 @@
 <h1 align="center">Antriksh Gangwar</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=3D+Perception+%2F%2F+Computer+Vision;Robotics+%2B+Precision+Agriculture;Systems+Design+%7C+Economics+%7C+B.Tech+Data+Science" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=3D+Perception+%2F%2F+Computer+Vision;Robotics+%2B+Precision+Agriculture;Gaming+%7C+Economics+%7C+B.Tech+Data+Science" alt="Typing SVG" />
 </p>
 
 <p align="center">
